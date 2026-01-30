@@ -1,0 +1,106 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    height: 175px;
+    background-color: slategray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.type{
+    height: 30px;
+    width: 250px;
+    padding: 15px;
+    background-color: rgb(129, 144, 159);
+}
+.type::placeholder{
+    color: aliceblue;
+}
+#btn{
+    height: 32px;
+    width: 75px;
+    background-color: aliceblue;
+    color: black;
+    border: none;
+    border-radius: 5px;
+}
+main{
+    background-color: rgb(70, 79, 87);
+    height: calc(100vh - 175px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+}
+.temp{
+    color: aliceblue;
+    font-size: 30px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: rgba(256, 256, 256, 0.2);
+    height: 248px;
+    width: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5%;
+}
+.temp:hover{
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.8); 
+}
+.location{
+    text-align: center;
+    background: rgba(256, 256, 256, 0.2);
+    height: 248px;
+    width: 15%;
+    border-radius: 5%;
+    padding-top: 68px;
+    padding-left: 21px;
+    
+}
+.location:hover{
+    box-shadow: 0 10px 30px rgba(256, 256, 256, 0.8); 
+}
+.loc{
+    font-size: 50px;
+    color: aliceblue;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 150px;
+    text-align: center;
+    overflow: scroll;
+}
+.uno{
+    display: flex;
+    color: aliceblue;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    gap: 9px;
+    padding-left: 12px;
+    padding-top: 12px;
+}
+.sun{
+    font-size: 45px;
+    text-align: center;
+
+}
+.sunny{
+    font-size: 25px;
+    color: aliceblue;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-top: 5px;
+}
+.icon{
+    background: rgba(256, 256, 256, 0.2);
+    height: 248px;
+    width: 15%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5%;
+}
+.icon:hover{
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8); 
+}
+
